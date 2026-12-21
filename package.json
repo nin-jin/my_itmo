@@ -1,6 +1,6 @@
 {
   "name": "my_itmo",
-  "version": "0.0.1",
+  "version": "0.0.20261221163754",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$my_itmo",
     "$my",
@@ -254,9 +258,5 @@
     "$mol_store_native",
     "$mol_mem_force",
     "$mol_store_safe"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
