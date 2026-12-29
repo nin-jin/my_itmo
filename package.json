@@ -1,6 +1,6 @@
 {
   "name": "my_itmo",
-  "version": "0.0.20261228172928",
+  "version": "0.0.20261229153643",
   "exports": {
     "node": {
       "import": "./node.mjs",
